@@ -1,0 +1,21 @@
+1. Company Overview
+Wissen Technology Private Limited is a global technology consulting and solutions company headquartered in Bengaluru, India. It was incorporated in 2013 and is part of the larger Wissen Group, which has a presence in the United States, the United Kingdom, India, and Mexico. The company primarily serves clients in sectors like banking and financial services, telecommunications, healthcare, and retail. It is known for delivering large-scale enterprise solutions, product engineering, and digital transformation services to some of the world’s leading Fortune 500 companies.
+
+2. Services and Expertise
+Wissen Technology provides end-to-end technology services including software development, cloud computing, big data and analytics, artificial intelligence, machine learning, DevOps, and robotic process automation (RPA). The company also specializes in application modernization, mobility solutions, and quality engineering. Its strong focus on digital innovation and modern architectures such as microservices and containerization helps clients transform legacy systems into scalable, efficient platforms.
+
+3. Global Presence and Clients
+The company operates development centers in multiple Indian cities such as Bengaluru, Pune, and Hyderabad, while also maintaining international offices in the United States and the United Kingdom. Wissen Technology has worked with several top-tier banks, financial institutions, and telecom firms, helping them build and maintain mission-critical applications. Over the years, it has built a reputation for reliable delivery and high technical competence, handling projects valued at over a billion dollars collectively.
+
+4. Work Culture and Values
+Wissen Technology promotes a professional and collaborative work culture. The organization focuses on continuous learning, technical excellence, and customer-centric values. It encourages employees to stay updated with emerging technologies through internal training and innovation programs. Employee feedback suggests that the company offers flexibility, opportunities for skill enhancement, and a dynamic environment suited for both freshers and experienced professionals.
+
+5. Recognition and Vision
+Wissen Technology has steadily grown into one of India’s respected mid-sized IT companies with a global outlook. It has been recognized for its strong domain expertise in financial technology and commitment to delivering high-quality solutions. The company’s vision is to help clients achieve digital transformation through innovation, agility, and cutting-edge technology. With its expanding footprint and investment in new technologies, Wissen Technology aims to continue being a trusted technology partner for enterprises worldwide.
+
+
+
+Wissen Technology was founded in 2013. It has offices in India, the USA, and the UK.
+The company provides IT consulting, software development, and data analytics services.
+Wissen focuses on financial technology, telecom, and healthcare sectors.
+The company has more than 5000 employees globally.

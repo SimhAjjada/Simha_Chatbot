@@ -1,0 +1,16 @@
+flask==3.0.3
+langchain==0.3.4
+langchain-core==0.3.13
+langchain-community==0.3.3
+langchain-huggingface==0.1.1
+sentence-transformers==3.1.1
+torch==2.4.1
+transformers==4.45.2
+huggingface-hub==0.23.2
+numpy==1.26.4
+faiss-cpu==1.8.0
+python-dotenv==1.0.1
+openai-whisper>=20230402
+SpeechRecognition>=3.8.1
+pyttsx3>=2.90
+gTTS>=2.3.0
